@@ -1,10 +1,4 @@
 const concepts = {
-  "vision-halo": {
-    "name": "Vision Halo",
-    "alt": "Vision Halo black wraparound eyewear with Tyrian Purple lenses and a subtle aqua ring detail",
-    "description": "A sleek eyewear concept exploring visual guidance through a wraparound silhouette, Tyrian Purple lenses, and a subtle aqua detail.",
-    "image": "assets/vision-halo.webp"
-  },
   "desk-buddy": {
     "name": "Desk Buddy",
     "alt": "Desk Buddy black desktop puck with a woven top, purple light ring, and small aqua indicator",

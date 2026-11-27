@@ -294,3 +294,25 @@ body.modal-open { overflow: hidden; }
   .aerocore-subtitle { font-size: 20px; margin-top: 16px; }
   .aerocore-visual figcaption { font-size: 13px; }
 }
+
+/* The glasses are the Tyrian Sights brand emblem. */
+.brand { display: inline-flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.brand-symbol { width: 104px; height: 64px; object-fit: contain; }
+.brand .wordmark { font-size: 22px; letter-spacing: 6px; }
+.brand .wordmark span { font-size: 11px; letter-spacing: 6px; margin-top: 7px; }
+footer .brand .wordmark { font-size: 20px; }
+.brand-emblem { max-width: 500px; margin: 35px 0; padding: 24px; border: 1px solid var(--line); border-radius: 4px; background: linear-gradient(135deg, #190e18, var(--bg)); }
+.brand-emblem img { width: 100%; height: auto; max-height: 240px; object-fit: contain; }
+.brand-emblem figcaption { text-align: center; margin-top: 8px; }
+@media (max-width: 1000px) {
+  .brand { gap: 10px; }
+  .brand-symbol { width: 88px; height: 58px; }
+  .brand .wordmark { font-size: 21px; letter-spacing: 5px; }
+}
+@media (max-width: 650px) {
+  header { gap: 12px; }
+  .brand-symbol { width: 64px; height: 44px; }
+  .brand .wordmark, footer .brand .wordmark { font-size: 17px; letter-spacing: 3.5px; }
+  .brand .wordmark span { font-size: 10px; letter-spacing: 4px; margin-top: 6px; }
+  .brand-emblem { padding: 20px; }
+}
